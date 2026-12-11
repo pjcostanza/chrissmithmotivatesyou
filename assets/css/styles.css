@@ -238,4 +238,13 @@ footer a:hover{ color: var(--brand-gold); }
     bottom:14px;
   }
 }
+
+.hero-flyer {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.45);
+    border: 3px solid rgba(255,255,255,.2);
+}
 ..
